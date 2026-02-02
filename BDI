@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BDI Bank</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f7fb;
+        }
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        nav {
+            background-color: #00509e;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 30px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BDI Bank</h1>
+    <p>Trusted Banking for Every Filipino</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Accounts</a>
+    <a href="#">Loans</a>
+    <a href="#">Online Banking</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section>
+    <div class="card">
+        <h2>Savings Account</h2>
+        <p>Open a savings account with a minimum balance of <strong>₱1,000</strong>.</p>
+        <p>Earn competitive interest and manage your money securely.</p>
+    </div>
+
+    <div class="card">
+        <h2>Personal Loan</h2>
+        <p>Loan amounts up to <strong>₱500,000</strong> with low interest rates.</p>
+        <p>Flexible payment terms for your needs.</p>
+    </div>
+
+    <div class="card">
+        <h2>Online Banking</h2>
+        <p>Check balances, transfer funds, and pay bills anytime, anywhere.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 BDI Bank | Fictional website for educational purposes only</p>
+</footer>
+
+</body>
+</html>
